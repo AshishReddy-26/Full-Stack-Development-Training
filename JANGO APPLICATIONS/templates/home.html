@@ -1,0 +1,41 @@
+{% load static%}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>title</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <h1>HOME PAGE</h1>
+    <img src="{% static 'images/hanuman.jpg' %}">
+    <table border="1">
+        <tr>
+            <th>Image</th>
+            <th>First Name</th>
+            <th>Last Name</th>
+            <th>Age</th>
+            <th>Email</th>
+            <th>Phone number</th>
+            <th>Date Of Birth</th>
+            <th>Grade</th>
+            <th>Branch</yh>
+        </tr>
+        {% for i in s %}
+        <tr>
+            <td>
+                <img src="{{i.image.url}}" alt="" width="200px" height="200px"/>
+            </td>
+            <td>{{i.first_name}}</td>
+            <td>{{i.last_name}}</td>
+            <td>{{i.age}}</td>
+            <td>{{i.email}}l</td>
+            <td>{{i.phone}}</td>
+            <td>{{i.dob}}</td>
+            <td>{{i.grades}}</td>
+            <td>{{i.branch }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

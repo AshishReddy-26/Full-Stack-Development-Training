@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>title</title>
+      <style>
+        h1{
+            color:red;
+            background-color:black;
+        }
+    </style>
+</head>
+<body>
+    <h1>CONTACT US</h1>
+    <form action="">
+        {% csrf_token %}
+        <table>
+            {{forms.as_table}}
+        </table>
+    </form>
+</body>
+</html>

@@ -1,0 +1,13 @@
+.block,.inline{
+    height:100px;
+    width:100px;
+    font-size:20px;
+}
+.block{
+    background-color: rgba(0, 128, 0);
+    visibility: hidden;
+}
+.inline{
+    background-color: aqua;
+    display:inline-block;
+}

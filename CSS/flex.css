@@ -1,0 +1,32 @@
+nav{
+    height:600px;
+    width:600px;
+    border:10px solid;
+    border-radius:5px;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    gap:15px;}
+
+.a{
+    height:50px;
+    width:50px;
+    font-size:20px;
+    border:1px dashed;
+    color:white;
+    border-radius:5px;
+}
+.a1{
+    background-color:red;
+    justify-self: start;
+}
+.a2{
+    background-color: aqua;
+}
+.a3{
+    background-color: bisque;
+    order:-1;
+}
+.a4{
+    background-color:green;
+}

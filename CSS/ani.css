@@ -1,0 +1,60 @@
+ .box{
+    height:800px;
+    width:800px;
+    border:5px solid;
+    background:aqua;
+    background:url(hanuman.jpg);
+    background-repeat: no-repeat;
+    transition:all 6s ease 0.2s;}
+    /* transform:translatex(20%);
+    transform: translateY(30%); */
+    /* transform:translate(20%,30%);
+    transform: scale(1,1.5); */
+    /* transform: rotateX(360deg); 
+    transform: skew(2deg,2deg)*/
+    /* animation-name:start;
+    animation-duration:5s;
+    animation-timing-function:ease-in-out;
+    animation-delay:0.2s;
+    animation-iteration-count: infinite;
+
+} */
+/* button{
+     transform: skew(2deg,2deg);
+    transition-property: all;
+    transition-duration: 6s;
+    transition-timing-function: linear;
+    transition-delay: 2s;
+} */
+ /* @keyframes start{
+    100%{
+       
+        transform:rotate(60deg);
+    }
+    80%{
+        transform: scaleX(2.5);
+        padding:30px;
+    }
+    60%{
+        transform:skew(2deg,25deg);
+    }
+    30%{
+        transform:rotate(120deg);
+    }
+    0%{
+        transform: scale(1);
+    }
+ } */
+  /* @keyframes start{
+    from{
+        transform:rotate(deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+    }
+   */
+   .box:hover{
+    width:300px;
+    transform:rotatez(360deg);
+   }

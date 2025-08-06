@@ -1,0 +1,19 @@
+.box{
+    height:150px;
+    width:150px;
+    border:2px solid;
+}
+.box1{
+    background-color: aqua;
+    position:sticky;
+    right:20px;
+}
+.box2{
+    background-color: aquamarine;
+    position:sticky;
+}
+.box3{
+    background-color: antiquewhite;
+    position:sticky;
+    left:10px;
+}

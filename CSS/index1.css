@@ -1,0 +1,40 @@
+/* universal selector
+*{
+    font-size:70px;
+}
+h1{
+    background:black;
+}
+p{ 
+    text-align:center;
+    font-size:20px;
+}
+h2{
+   text-transform: uppercase; 
+}
+   */
+/*id selector*/
+#part-1{
+    background:rgba(9, 200, 120);
+}
+/* class selector*/
+.list{
+    background-color:rgba(38, 0, 255); 
+}
+/*group selector*/
+.list,div{
+    text-align:center;
+}
+/* descendant selector*/
+/*.list .first{
+    font-size: 50px;
+    color:green
+}
+.list .second{
+    text-transform: uppercase;
+}*/
+/* direct child selector*/
+.list > li{
+    color:rgba(24, 148, 11);
+    font-size:50px;
+}

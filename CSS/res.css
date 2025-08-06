@@ -1,0 +1,31 @@
+.container{
+    max-width: 800px;
+    border:5px solid;
+    margin:auto;
+    padding:50px 50px;
+    background-color: aqua;
+    box-shadow: 5px 5px 10px 10px goldenrod;
+}
+/* 16px means 1rem in browser */
+img{
+    width:100%;
+    max-width:400px;
+    height:500px;
+    border-radius:20px;
+}
+/* @media (min-width:1000px){
+   img{
+    max-width:600px;
+   } 
+   p{
+    font-size:1.5rem;
+    color:rgb(255, 127, 127);
+   }
+} */
+ @media (max-width:600px){
+   img{
+    max-width:600px;
+   } 
+   p{
+    font-size:1.5rem;
+    color:rgb(255, 127, 127);}
